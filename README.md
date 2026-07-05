@@ -68,6 +68,13 @@ Unlike a conventional **Cruise Control** system that only maintains a constant s
 * Modular embedded software architecture
 * Interactive simulation for control algorithm development and demonstration
 
+## 📞 Contact
+
+*Email: phatdz535@gmail.com
+*Linkedin: https://www.linkedin.com/in/lethanhphat/
+*Facebook: https://www.facebook.com/phat.truongthanh.10004/
+
+
 ---
 
 ## 🎯 Project Goal
